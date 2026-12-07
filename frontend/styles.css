@@ -1,0 +1,417 @@
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #1e293b;
+        }
+
+        header {
+            background-color: #143446;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin: 8px 0;
+            color: #cbd5e1;
+        }
+
+        #estadoConexion {
+            font-size: 13px;
+            margin-top: 15px;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        .titulo-fila {
+            margin: 25px 0 15px;
+            font-size: 22px;
+            color: #143446;
+        }
+
+        .fila {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .tarjeta {
+            background-color: white;
+            border: 1px solid #dbe3eb;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+            transition: transform 0.2s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-3px);
+        }
+
+        .imagen {
+            width: 100%;
+            height: 160px;
+            object-fit: contain;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        .imagen-contenedor {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 160px;
+        }
+
+        .imagen-alternativa {
+            font-size: 70px;
+        }
+
+        .nombre {
+            font-size: 24px;
+            margin: 15px 0 8px;
+        }
+
+        .ubicacion {
+            color: #64748b;
+            font-size: 14px;
+            margin: 6px 0;
+        }
+
+        .identificador {
+            background-color: #eaf0f5;
+            color: #475569;
+            padding: 5px 10px;
+            border-radius: 5px;
+            display: inline-block;
+            font-size: 12px;
+            margin: 5px 0;
+        }
+
+        .cantidad {
+            font-size: 42px;
+            font-weight: bold;
+            color: #143446;
+            margin: 15px 0 0;
+        }
+
+        .etiqueta-cantidad {
+            color: #64748b;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            width: 100%;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .btn-led {
+            background-color: #176b72;
+            color: white;
+        }
+
+        .btn-led:hover {
+            background-color: #12555b;
+        }
+
+        .led-encendido {
+            background-color: #eab308 !important;
+            color: #422006 !important;
+        }
+
+        .btn-nfc {
+            background-color: #e8eef4;
+            color: #334155;
+        }
+
+        .btn-nfc:hover {
+            background-color: #dbe4ed;
+        }
+
+        .btn-actualizar {
+            background-color: #176b72;
+            color: white;
+            font-size: 16px;
+            padding: 15px;
+        }
+
+        .btn-actualizar:hover {
+            background-color: #12555b;
+        }
+
+        .indicador-led {
+            width: 13px;
+            height: 13px;
+            display: inline-block;
+            border-radius: 50%;
+            background-color: #94a3b8;
+            margin-right: 5px;
+            vertical-align: middle;
+        }
+
+        .indicador-activo {
+            background-color: #facc15;
+            box-shadow: 0 0 12px #facc15;
+        }
+
+        .detalle {
+            max-width: 480px;
+            margin: 25px auto;
+        }
+
+        .detalle .imagen {
+            height: 220px;
+        }
+
+        .detalle .tarjeta {
+            padding: 30px;
+        }
+
+        .btn-regresar {
+            display: inline-block;
+            background-color: transparent;
+            color: #176b72;
+            text-decoration: none;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .informacion-retiro {
+            background-color: #eef6f6;
+            border: 1px solid #d5e5e5;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 18px;
+            margin: 10px 0;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .mensaje {
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 15px;
+            display: none;
+        }
+
+        .mensaje-exito {
+            display: block;
+            background-color: #dcfce7;
+            color: #166534;
+        }
+
+        .mensaje-error {
+            display: block;
+            background-color: #fee2e2;
+            color: #991b1b;
+        }
+
+        .resumen {
+            background-color: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 30px;
+            text-align: center;
+            border: 1px solid #dbe3eb;
+        }
+
+        .configuracion {
+            max-width: 500px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 12px;
+            border: 1px solid #dbe3eb;
+        }
+
+        .configuracion summary {
+            cursor: pointer;
+            font-weight: bold;
+            color: #475569;
+        }
+
+        .configuracion input {
+            font-size: 14px;
+        }
+
+        .btn-conectar {
+            background-color: #143446;
+            color: white;
+        }
+
+        .btn-reiniciar {
+            background-color: #fee2e2;
+            color: #991b1b;
+        }
+
+        footer {
+            padding: 20px;
+            text-align: center;
+            font-size: 13px;
+            color: #64748b;
+        }
+
+        @media (max-width: 650px) {
+
+            main {
+                padding: 12px;
+            }
+
+            .fila {
+                gap: 8px;
+            }
+
+            .tarjeta {
+                padding: 10px;
+            }
+
+            .imagen {
+                height: 85px;
+            }
+
+            .imagen-contenedor {
+                min-height: 85px;
+            }
+
+            .nombre {
+                font-size: 15px;
+            }
+
+            .cantidad {
+                font-size: 28px;
+            }
+
+            .ubicacion {
+                font-size: 11px;
+            }
+
+            .identificador {
+                font-size: 10px;
+            }
+
+            .etiqueta-cantidad {
+                font-size: 11px;
+            }
+
+            button {
+                font-size: 11px;
+                padding: 10px 5px;
+            }
+
+            .detalle .tarjeta {
+                padding: 20px;
+            }
+
+            .detalle .nombre {
+                font-size: 25px;
+            }
+
+            .detalle .cantidad {
+                font-size: 45px;
+            }
+
+            .detalle button {
+                font-size: 16px;
+            }
+        }
+
+.alerta {padding:16px; background:#fff3cd; border-radius:8px; margin:16px 0} .nota {font-size:14px;line-height:1.5;color:#475569} a {color:#176b72} .led-estado{min-height:22px} #aviso {max-width:1050px;margin:16px auto;padding:12px} [hidden]{display:none!important} .registro{overflow:auto} table{width:100%;border-collapse:collapse} td,th{text-align:left;padding:10px;border-bottom:1px solid #dbe3eb} button:focus-visible,a:focus-visible{outline:3px solid #eab308;outline-offset:3px}
+
+/* Operaciones de inventario y seguimiento de la plataforma compartida. */
+.operacion {
+    background: #fff;
+    border: 1px solid #dbe3eb;
+    border-radius: 15px;
+    margin-top: 20px;
+    padding: 22px;
+}
+.operacion h2 {margin: 0 0 14px; font-size: 22px; color: #143446;}
+.operacion h3 {margin: 0 0 8px; font-size: 18px;}
+.operacion p, .resumen, .reserva, .recibo {line-height: 1.5;}
+.pasos {padding-left: 22px; margin: 0 0 20px; color: #475569; line-height: 1.6;}
+.pasos li + li {margin-top: 4px;}
+.instruccion {padding: 15px; border-radius: 10px; background: #eef6f6;}
+[data-action] {background: #176b72; color: #fff;}
+[data-action]:hover:not(:disabled) {background: #12555b;}
+.btn-secundario, .btn-secundario:hover:not(:disabled) {
+    background: #e8eef4;
+    color: #334155;
+}
+.estado-pesaje {padding: 16px; border: 1px solid #c6dce3; border-radius: 10px; background: #edf5f8;}
+.estado-pesaje p:last-child {margin-bottom: 0;}
+.estado-listo_para_confirmar {border-color: #91c6b1; background: #edf8f1;}
+.estado-requiere_revision {border-color: #e8c779; background: #fff7e7;}
+.cantidad-calculada {display: grid; gap: 4px; margin: 22px 0; text-align: center; color: #475569;}
+.cantidad-calculada output {font-size: 48px; font-weight: 700; color: #143446;}
+.cantidad-calculada span:last-child {font-size: 13px;}
+.lecturas {display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 18px 0;}
+.lecturas div {padding: 12px; border-radius: 8px; background: #f0f4f8; min-width: 0;}
+.lecturas dt {font-size: 13px; color: #475569;}
+.lecturas dd {margin: 7px 0 0; font-weight: 700; overflow-wrap: anywhere;}
+.reserva {background: #eaf0f5; border-left: 4px solid #176b72; border-radius: 8px; padding: 16px 20px; margin-bottom: 20px;}
+.recibo {padding: 20px; background: #ecf8f0; border: 1px solid #9dcfb0; border-radius: 12px; margin: 0 0 20px;}
+.recibo h2 {margin-top: 0; color: #166534;}
+.recibo-cancelado {background: #f0f4f8; border-color: #cbd5e1;}
+.recibo-cancelado h2 {color: #334155;}
+.enlace-boton {display: inline-block; padding: 10px 14px; background: #176b72; color: #fff; border-radius: 8px; text-decoration: none; font-weight: 700;}
+.error-texto {color: #9a3412; line-height: 1.5;}
+.sensores {display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 30px;}
+.sensores > div {padding: 18px; border: 1px solid #dbe3eb; background: #fff; border-radius: 12px;}
+.sensores h2 {margin: 0 0 12px; font-size: 18px; color: #143446;}
+.dato-sensor {font-size: 20px; font-weight: 700; margin: 0; overflow-wrap: anywhere;}
+.registro table {min-width: 620px;}
+.registro th {background: #eaf0f5; color: #143446;}
+.registro td {vertical-align: top;}
+#aviso:empty {display: none;}
+@media (max-width: 650px) {
+    .operacion {padding: 16px;}
+    .operacion button, .alerta button {font-size: 15px; min-height: 44px;}
+    .sensores {gap: 10px;}
+    .sensores > div {padding: 14px;}
+    .sensores h2 {font-size: 16px;}
+    .dato-sensor {font-size: 17px;}
+    .lecturas {grid-template-columns: 1fr;}
+}

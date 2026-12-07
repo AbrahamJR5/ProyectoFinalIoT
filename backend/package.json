@@ -1,0 +1,38 @@
+{
+  "name": "picksense-backend",
+  "version": "2.2.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "dev": "tsx watch src/main.ts",
+    "test": "npm run build && node --test test/*.test.cjs && npm run test:frontend",
+    "migrate": "node dist/db.service.js",
+    "test:db": "npm run build && RUN_DB_TEST=1 node --test test/database.test.cjs",
+    "test:frontend": "node ../frontend/test/state.test.cjs"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.0",
+    "@nestjs/core": "^11.1.0",
+    "@nestjs/platform-express": "^11.1.0",
+    "@nestjs/platform-ws": "^11.1.0",
+    "@nestjs/websockets": "^11.1.0",
+    "dotenv": "^16.6.0",
+    "express": "^5.1.0",
+    "mqtt": "^5.14.0",
+    "mysql2": "^3.15.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^24.0.0",
+    "@types/ws": "^8.18.0",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.0"
+  }
+}

@@ -1,0 +1,4 @@
+PickSense 2.2.0
+Parche mínimo sobre el backend original. Retiros con captura manual y validación por HX711.
+Firmware main.cpp SHA-256: dc634a43730110f200a194798c63a25466a07e52018eb7b0d1ac951e64f13002
+Verificación y alcance: README.md

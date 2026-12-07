@@ -1,0 +1,9 @@
+Las seis imágenes son referencias de catálogo generadas para PickSense.
+Para usar fotografías de la maqueta, reemplaza el JPEG de cada producto por tu foto con el mismo nombre:
+
+cables.jpg
+conectores.jpg
+adaptadores.jpg
+tornillos.jpg
+tuercas.jpg
+rondanas.jpg

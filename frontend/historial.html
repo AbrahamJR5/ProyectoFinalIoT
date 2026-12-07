@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PickSense · Historial</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/historial.js" defer></script>
+</head>
+<body>
+  <header><h1>PickSense</h1><p>Últimos 50 retiros registrados</p></header>
+  <main>
+    <a href="/">← Inventario</a>
+    <p id="estado" role="status">Consultando los movimientos guardados…</p>
+    <div class="registro">
+      <table>
+        <thead><tr><th scope="col">Fecha local</th><th scope="col">Producto</th>
+          <th scope="col">Piezas retiradas</th><th scope="col">Variación de carga</th><th scope="col">Origen del conteo</th>
+          <th scope="col">Restantes al retirar</th></tr></thead>
+        <tbody id="filas"></tbody>
+      </table>
+    </div>
+    <p class="nota">«Sensor de peso» identifica una cantidad calculada a partir de la medición.
+      «Captura manual con HX711» indica que la persona contó las piezas y el sensor detectó el cambio de carga.
+      Los movimientos anteriores conservan el origen con el que se registraron.</p>
+  </main>
+</body>
+</html>
